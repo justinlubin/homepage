@@ -882,11 +882,16 @@ footer {
 #overview {
 	display: flex;
 	gap: var(--spacing-small);
+	align-items: center;
 }
 
-#overview img {
-	border-right: 1px dotted var(--crisp-border);
-	padding-right: var(--spacing-small);
+#overview-image {
+	width: 225px;
+}
+
+.resources {
+	border-left: 1px dotted var(--crisp-border);
+	padding-left: var(--spacing-small);
 }
 
 @media (max-width: 700px) {
@@ -894,13 +899,15 @@ footer {
 		display: block;
 	}
 
-	#overview img {
+	#overview-image {
+		width: 100%;
+		margin-bottom: var(--spacing-small);
+	}
+
+	#overview-image img {
 		display: block;
 		width: 80%;
 		margin: auto;
-		margin-bottom: var(--spacing-small);
-		border-right: none;
-		padding: 0;
 	}
 
 	.resources {
@@ -908,6 +915,7 @@ footer {
 		padding-bottom: var(--spacing-small);
 		border-top: 1px dotted var(--crisp-border);
 		border-bottom: 1px dotted var(--crisp-border);
+		border-left: none;
 	}
 }
 
