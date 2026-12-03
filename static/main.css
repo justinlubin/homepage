@@ -192,10 +192,11 @@ code {
 }
 
 .resources {
-	padding-top: var(--spacing-small);
-	padding-bottom: var(--spacing-small);
-	border-top: 1px dotted var(--crisp-border);
-	border-bottom: 1px dotted var(--crisp-border);
+	padding: var(--spacing-small) 0;
+	/* padding-bottom: var(--spacing-small); */
+	/* border: 1px dotted var(--crisp-border); */
+	/* border-radius: 3px; */
+	/* border-bottom: 1px dotted var(--crisp-border); */
 }
 
 @keyframes bob-text {
@@ -875,6 +876,34 @@ footer {
 #page .qed {
 	float: right;
 }
+
+/* Overview figure */
+
+#overview {
+	display: flex;
+	gap: var(--spacing-small);
+}
+
+#overview object {
+	border-right: 1px dotted var(--crisp-border);
+	padding-right: var(--spacing-small);
+}
+
+@media (max-width: 700px) {
+	#overview {
+		display: block;
+	}
+
+	#overview object {
+		display: block;
+		width: 80%;
+		margin: auto;
+		margin-bottom: var(--spacing-small);
+		border-right: none;
+		padding: 0;
+	}
+}
+
 
 /* Screen size adjustments */
 

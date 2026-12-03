@@ -22,21 +22,28 @@ Justin Lubin
     </span>
   </p>
 
-  <p class="resources">
-    <strong>Programming by Navigation (PBN) Resources:</strong>
-    <a href="https://dl.acm.org/doi/10.1145/3729264">original paper at PLDI&nbsp;&rsquo;25</a>
-    (<a href="https://www.youtube.com/watch?v=H_F6epzaeBE">presentation</a>,
-    <a href="https://github.com/justinlubin/honeybee">repo</a>) ◦
-    <a href="https://honeybee-lang.org/">Honeybee (PBN for scientific analyses)</a> ◦
-    <a href="https://doi.org/10.64898/2026.10.21.760774">bio paper 1 using Honeybee</a>,
-    <a href="https://doi.org/10.64898/2026.02.24.707761">bio paper 2 using Honeybee</a> ◦
-    <a href="https://dl.acm.org/doi/10.1145/3808344">PBN for debugging proof search at PLDI&nbsp;&rsquo;26</a>
-    (<a href="https://github.com/justinlubin/aonav">repo</a>,
-    <a href="https://github.com/mjpreigh/lean-pbn">as a tactic in Lean</a>) ◦
-    <a href="https://doi.org/10.48550/arXiv.2611.35064">PBN for user-schedulable tensor
-      algebra compilation</a> ◦
-    <a href="https://github.com/justinlubin/tinypbn/">tinypbn: pedagogical PBN in ~50 lines of Python</a>
-  </p>
+  <div id="overview">
+    <object type="image/svg+xml" data="/assets/overview.svg"
+      alt="A photo of Justin in an experimental biology laboratory. He is wearing a lab coat and safety goggles and is holding a pipette. He is standing, smiling, next to a an open lab notebook and machine displaying some collected data."
+      width="225">
+    </object>
+
+    <p class="resources">
+      <strong>Programming by Navigation (PBN) Resources:</strong>
+      <a href="https://dl.acm.org/doi/10.1145/3729264">original paper at PLDI&nbsp;&rsquo;25</a>
+      (<a href="https://www.youtube.com/watch?v=H_F6epzaeBE">presentation</a>,
+      <a href="https://github.com/justinlubin/honeybee">repo</a>) ◦
+      <a href="https://honeybee-lang.org/">Honeybee (PBN for scientific analyses)</a> ◦
+      <a href="https://doi.org/10.64898/2026.10.21.760774">bio paper 1 using Honeybee</a>,
+      <a href="https://doi.org/10.64898/2026.02.24.707761">bio paper 2 using Honeybee</a> ◦
+      <a href="https://dl.acm.org/doi/10.1145/3808344">PBN for debugging proof search at PLDI&nbsp;&rsquo;26</a>
+      (<a href="https://github.com/justinlubin/aonav">repo</a>,
+      <a href="https://github.com/mjpreigh/lean-pbn">as a tactic in Lean</a>) ◦
+      <a href="https://doi.org/10.48550/arXiv.2611.35064">PBN for user-schedulable tensor
+        algebra compilation</a> ◦
+      <a href="https://github.com/justinlubin/tinypbn/">tinypbn: pedagogical PBN in ~50 lines of Python</a>
+    </p>
+  </div>
 
   <figure class="right">
     <a href="/img/wet-lab.jpg">
@@ -48,16 +55,20 @@ Justin Lubin
     </figcaption>
   </figure>
 
+
   <p>
-    We will always need ways to communicate and refine our specifications to
-    computers, not just ways to generate code.
-    <b>My research vision is to eliminate the hardest challenges in writing
-      specifications&mdash;a barrier that stands between scientists and the
-      next great discoveries in science</b>,
+    The hardest thing about programming is figuring out what we want the computer to do.
+    <b>
+      I invent formal techniques to help users learn their own intent&mdash;and turn it into specifications.
+    </b>
+
+    My vision is to make it easy to learn, communicate, and refine our intent, eliminating a barrier
+    between scientists and the next great scientific discoveries,
     as I&rsquo;ve discovered in my four-year embedding with experimental biologists.
   </p>
+
   <p>A core insight I use to achieve this vision is that we can apply Programming
-    Languages techniques&mdash;and enforce correctness guarantees&mdash;not
+    Languages techniques&mdash;and provide formal guarantees&mdash;not
     only on programs, but on the interactions we use to <i>build</i> those
     programs.
     My research approach starts with close collaboration with domain
@@ -74,8 +85,7 @@ Justin Lubin
     solutions for big problems across domains as diverse as biology, proof
     engineering, computer architecture, and machine learning.
     Using Programming by Navigation, dozens of biologists have created their
-    own data analyses for the first time, all guaranteed correct by
-    construction.
+    own data analyses for the first time.
   </p>
 
   <p>
@@ -1212,6 +1222,6 @@ Justin Lubin
 </main>
 
 <footer>
-  Last updated: 2026-12-01. Happy Fall! 🍂
+  Last updated: 2026-12-02. Happy Fall! 🍂
 </footer>
 {% endblock %}
