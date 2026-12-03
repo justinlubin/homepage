@@ -884,7 +884,7 @@ footer {
 	gap: var(--spacing-small);
 }
 
-#overview object {
+#overview img {
 	border-right: 1px dotted var(--crisp-border);
 	padding-right: var(--spacing-small);
 }
@@ -894,7 +894,7 @@ footer {
 		display: block;
 	}
 
-	#overview object {
+	#overview img {
 		display: block;
 		width: 80%;
 		margin: auto;
