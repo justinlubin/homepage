@@ -95,7 +95,7 @@ Justin Lubin
       href="https://sites.google.com/berkeley.edu/nunezlab/">Nuñez Lab</a>! ☺
   </p>
 
-  <h2>Selected Publications</h2>
+  <h2>Selected Conference and Journal Publications</h2>
 
   <p>
     For more, please see my <a href="/assets/lubin-cv.pdf">CV</a>
@@ -1201,6 +1201,131 @@ Justin Lubin
     </li>
   </ul>
 
+  <h2>Workshop Papers</h2>
+
+  <ul class="publications">
+    <li>
+      <div class="venue">
+        <p>YArch<span>2026</span></p>
+      </div>
+      <div>
+        <h3>
+          Interactive Design Space Exploration for Sparse Accelerators
+        </h3>
+        <ul class="authors">
+          <li>Evan Williams</li>,<li class="mod">&dagger;</li>
+          <li class="me">Justin Lubin</li>,
+          <li>Rubens Lacouture</li>, and
+          <li>Olivia Hsu</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="venue">
+        <p>LATTE<span>2026</span></p>
+      </div>
+      <div>
+        <h3>
+          <a href="https://capra.cs.cornell.edu/latte26/paper/latte26-final6.pdf">
+            Interactive Compiler Scheduling with Strong Guarantees</a>
+        </h3>
+        <ul class="authors">
+          <li>Evan Williams</li>,<li class="mod">&dagger;</li>
+          <li class="me">Justin Lubin</li>,
+          <li>Rubens Lacouture</li>, and
+          <li>Olivia Hsu</li>
+        </ul>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Scheduling languages have become increasingly common in optimizing compilers for hardware accelerators.
+            However, achieving high performance often requires substantial manual design space exploration. On the other
+            hand, auto-schedulers reduce users' ability to tune hardware mappings for desired properties and can lead to
+            suboptimal results. Instead, what if we could retain the ability for users to construct any legal hardware
+            mapping while also providing them a scaffolded design space exploration experience?
+          </p>
+          <p>
+            To explore this vision, we propose using interactive program synthesis with strong guarantees on the
+            interaction and resulting schedule. We use Programming by Navigation (an interactive synthesis approach that
+            ensures users always remain en route to a valid schedule while retaining the ability to reach any valid
+            schedule) to construct hardware mappings for FuseFlow (a sparse machine learning compiler that targets
+            multiple hardware backends). Through this work, we argue for systems that leverage interactive program
+            synthesis with strong guarantees to support the design process, allowing users to focus on the most
+            important mapping decisions for performance.
+          </p>
+        </details>
+      </div>
+    </li>
+    <li>
+      <div class="venue">
+        <p>PLATEAU<span>2023</span></p>
+      </div>
+      <div>
+        <h3>
+          <a href="https://doi.org/10.1184/R1/22277332.v1">
+            Searching for Incidental Specifications</a>
+        </h3>
+        <ul class="authors">
+          <li>Jeremy Ferguson</li>,<li class="mod">&#8727;&dagger;</li>
+          <li>Jacob Yim</li>,<li class="mod">&#8727;&dagger;</li>
+          <li>Kevin Ye</li>,<li class="mod">&#8727;&dagger;</li> and
+          <li class="me">Justin Lubin</li>
+        </ul>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Program synthesizers&mdash;tools that automatically generate code based on a user-provided
+            specification&mdash;aim
+            to lighten the burden of programming by ideally swapping the cost of manually performing a task or writing
+            code for a task with the cost of writing a specification for that task. A concern of fundamental importance
+            to the usability of these synthesizers is therefore to ensure that the specification cost is less than the
+            manual cost. In this short paper, we discuss methods from human-computer interaction, techniques from
+            software engineering and data mining, and theories from cognitive science that could directly help answer
+            the question of what tasks are amenable to having specifications derived from users' existing behaviors and
+            processes rather than having users go out of their way to provide something new to the
+            synthesizer&mdash;thereby
+            ensuring the cost of specification is appropriately lower. We hope that this discussion is useful for
+            synthesis designers and sparks interest in further investigation into how we can derive specifications from
+            users' existing behaviors and processes.
+          </p>
+        </details>
+      </div>
+    </li>
+    <li>
+      <div class="venue">
+        <p>PLATEAU<span>2019</span></p>
+      </div>
+      <div>
+        <h3>
+          <a href="https://doi.org/10.4230/OASIcs.PLATEAU.2019.3">
+            Type-Directed Program Transformations for the Working Functional Programmer</a>
+        </h3>
+        <ul class="authors">
+          <li class="me">Justin Lubin</li> and
+          <li>Ravi Chugh</li>
+        </ul>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            We present preliminary research on Deuce<sup>+</sup>, a set of tools integrating plain text editing with
+            structural
+            manipulation that brings the power of expressive and extensible type-directed program transformations to
+            everyday, working programmers without a background in computer science or mathematical theory.
+            Deuce<sup>+</sup>
+            comprises three components: (i) a novel set of type-directed program transformations, (ii) support for
+            syntax constraints for specifying "code style sheets" as a means of flexibly ensuring the consistency of
+            both the concrete and abstract syntax of the output of program transformations, and (iii) a domain-specific
+            language for specifying program transformations that can operate at a high level on the abstract (and/or
+            concrete) syntax tree of a program and interface with syntax constraints to expose end-user options and
+            alleviate tedious and potentially mutually inconsistent style choices. Currently, Deuce<sup>+</sup> is in
+            the design
+            phase of development, and discovering the right usability choices for the system is of the highest priority.
+          </p>
+        </details>
+      </div>
+    </li>
+  </ul>
+
   <h2>Fun Stuff</h2>
 
   <ul id="fun-stuff">
@@ -1223,6 +1348,6 @@ Justin Lubin
 </main>
 
 <footer>
-  Last updated: 2026-12-02. Happy Fall! 🍂
+  Last updated: 2026-12-03. Happy Fall! 🍂
 </footer>
 {% endblock %}
