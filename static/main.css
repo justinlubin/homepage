@@ -172,7 +172,7 @@ code {
 
 .named.callout {
 	margin-top: calc(1.5 * var(--spacing-large));
-	font-style: italic;
+	/* font-style: italic; */
 }
 
 .named.callout>span:first-child {
@@ -901,31 +901,19 @@ footer {
 	padding-left: var(--spacing-small);
 }
 
-@media (max-width: 700px) {
-	#overview {
-		display: block;
-	}
+/* Faculty Job Market */
 
-	#overview-image {
-		width: 100%;
-		margin-bottom: var(--spacing-small);
-	}
-
-	#overview-image img {
-		display: block;
-		width: 80%;
-		margin: auto;
-	}
-
-	.resources {
-		padding-top: var(--spacing-small);
-		padding-bottom: var(--spacing-small);
-		border-top: 1px dotted var(--crisp-border);
-		border-bottom: 1px dotted var(--crisp-border);
-		border-left: none;
-	}
+.faculty-job-market {
+	border-width: 1px;
 }
 
+.faculty-job-market span {
+	white-space: nowrap;
+}
+
+.faculty-job-market i {
+	margin-left: 5px;
+}
 
 /* Screen size adjustments */
 
@@ -987,5 +975,39 @@ footer {
 
 	main figure img {
 		width: 150px;
+	}
+
+	.faculty-job-market b {
+		display: block;
+	}
+}
+
+@media (max-width: 700px) {
+	#overview {
+		display: block;
+	}
+
+	#overview-image {
+		width: 100%;
+		margin-bottom: var(--spacing-small);
+	}
+
+	#overview-image img {
+		display: block;
+		width: 80%;
+		margin: auto;
+	}
+
+	.resources {
+		padding-top: var(--spacing-small);
+		padding-bottom: var(--spacing-small);
+		border-top: 1px dotted var(--crisp-border);
+		border-bottom: 1px dotted var(--crisp-border);
+		border-left: none;
+	}
+
+	.faculty-job-market span {
+		display: block;
+		margin-top: 5px;
 	}
 }
