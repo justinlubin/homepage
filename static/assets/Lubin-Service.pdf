@@ -1,0 +1,208 @@
+\documentclass[10pt]{article}
+
+\usepackage[tt=false, type1=true]{libertine}
+\usepackage[varqu]{zi4}
+\usepackage[libertine]{newtxmath}
+
+% \usepackage[margin=1in,headsep=1em]{geometry}
+\usepackage[margin=1in,headsep=1em]{geometry}
+\usepackage{fancyhdr}
+\usepackage[parfill]{parskip}
+\usepackage[colorlinks=true]{hyperref}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{soul}
+
+\usepackage{tikz}
+
+\newcommand{\hlc}[2][yellow]{{%
+    \colorlet{foo}{#1}%
+  \sethlcolor{foo}\hl{#2}}%
+}
+
+\newcommand{\hls}[1]{\hlc[yellow!20]{#1}}
+
+\DeclareRobustCommand{\chev}[1]{%
+  \tikz[baseline=-0.65ex]\draw[fill=#1]
+(0,0.75ex)--(0.7em,0.75ex)--(1em,0)--(0.7em,-0.75ex)--(0,-0.75ex)--(0.3em,0)--cycle;\hspace{-0.1em}}
+
+\renewcommand{\footnotesize}{\scriptsize}
+\makeatletter
+\renewcommand\@makefntext[1]{\noindent\@makefnmark\hspace{0.2em}#1}
+\makeatother
+
+% \definecolor{ACMDarkBlue}{cmyk}{1,0.58,0,0.21}
+\definecolor{ACMPurple}{cmyk}{0.55,1,0,0.15}
+% \hypersetup{
+%   linkcolor=ACMDarkBlue,
+%   citecolor=ACMPurple,
+%   urlcolor=ACMDarkBlue,
+%   filecolor=ACMDarkBlue
+% }
+
+\hypersetup{
+  linkcolor=NavyBlue,
+  citecolor=ACMPurple,
+  urlcolor=NavyBlue,
+  filecolor=NavyBlue
+}
+
+\titleformat*{\section}{\large\bfseries}
+\titleformat*{\subsection}{\fontsize{11}{13}\selectfont\bfseries}
+\titlespacing*{\section}{0pt}{0.6\baselineskip}{0.4\baselineskip}
+\titlespacing*{\subsection}{0pt}{0.6\baselineskip}{0.4\baselineskip}
+% \titlespacing*{\paragraph}{0pt}{1.5ex plus 0.5ex minus 0.2ex}{1em}
+\titlespacing*{\paragraph}{0pt}{1.5ex plus 1ex minus 0.2ex}{1em}
+
+\pagestyle{fancy}
+\fancyfoot{}
+\fancyhead[L]{\textbf{Justin Lubin, UC Berkeley}}
+\fancyhead[R]{\textbf{Service Statement}}
+
+\newcommand{\todo}[1]{{\color{red}\guillemotleft#1\guillemotright}}
+
+\begin{document}
+
+I am extremely grateful to academic communities I am a part of.
+As faculty, I will continue to the reciprocate the support I have received---and encourage my students to do the same---so that others can benefit from, grow with, and contribute back to these same communities.
+To achieve lasting impact, I focus my service beyond a single slice of the academy, from broadening CS participation all the way to stewarding a flourishing research community.
+
+\paragraph{\chev{black}\chev{white}\chev{white}\chev{white}\, \hls{Broadening Participation in Computing}}
+
+As academics, our service naturally begins by bringing others into the fold.
+To do so, I've worked with programs like Berkeley's Transfer-to-Excellence REU, a research experience for community college students seeking to transfer to four-year universities.
+I've also been a Graduate Tutor for Berkeley Underground Scholars, where I've taught formerly-incarcerated students CS and math, and Berkeley's Incarceration to College program, where I taught at a juvenile detention center to prepare students for college post-incarceration.
+For some of the formerly-incarcerated students I taught, it was the first time they had used a personal computer since the early 2000s, and my job was to get them up to speed in programming.
+With younger learners, I have been a Curriculum Designer and Activity Leader for the Girl Scout Engineering Day and the compileHer Tech Capstone (a CS educational program for middle school girls on the south side of Chicago) to foster early excitement for computing.
+I also make a point of continuing to mentor students even past the formal end dates of the program in which we start working together.
+For example, in the Transfer-to-Excellence REU I mentioned earlier,
+I served as a Graduate Student Mentor for community college student Fayaz Shaik in his first experience with research.
+Afterward,
+I continued to meet with Fayaz to help him navigate his next steps in CS: ultimately, an internship at the
+SLAC National Accelerator Laboratory at Stanford, then an MS at Georgia Tech.
+
+\paragraph{Building Bridges to Biology}
+
+I've also intentionally carved off time to teach programming to wet lab biologists through workshops with materials I've designed.
+This includes both workshops on using the programming tools I've invented, but also programming skills writ large.
+Many scientists I have worked with have intensely negative emotional experiences with programming (one described the experience of programming as having ``war flashbacks''), but, after working with me, they've described ``really enjoying'' it, and even asking for programming ``homework.''
+I've even used Programming by Navigation to teach biology, which one student commented was ``1000000X better'' than what they could do before, and
+% ``It teaches you to think about the steps involved to go from raw sequencing results to the final outcome. The process of thinking backwards from the desired result to the steps beforehand is especially educational. I also like that
+another emphasizing that ``it allows us to make an educated choice on what tool to use during each step, so that we are not immediately drowning in all the information available out there.''
+
+% - BUS
+% - ICP
+% - wicse girl scouts
+% - tte reu
+% - compileHer Tech Capstone — Activity Leader
+
+% - bringing wet lab biologists into the fold
+% - workshops on my programming tool
+% - teaching in academic labs how to do bioinformatics
+
+\paragraph{\chev{white}\chev{black}\chev{white}\chev{white}\, \hls{Increasing Access to Graduate School}}
+
+Once students are enrolled in a CS degree, it is important to ensure they are empowered to continue in academia.
+I've been a Grad School Advisor for Berkeley's
+undergraduate Association of Women in EE\&CS,
+where I've hosted office hours to advise women and nonbinary undergraduates interested in pursuing a PhD, many of whom had no other academic advisor to turn to.
+Since 2023, I've given extensive written feedback to Berkeley PhD applicants as a Reviewer for the Equal Access to Application Assistance Program, whose mission is to ensure that all students have the opportunity for feedback on their applications, not just those in already-established labs.
+On the institutional side, I've served as a Graduate Admissions Representative for Berkeley EECS, where I specifically flagged students that demonstrated nontraditional indicators of research potential---not just those that already had first-author publications in top-tier venues.
+Finally, I've been Coordinator for the Berkeley EECS Visit Days and a 5-time Peer Advisor, ensuring that students, regardless of their background, can make an informed decision about which grad school they see themselves succeeding best in.
+
+\paragraph{\chev{white}\chev{white}\chev{black}\chev{white}\, \hls{Supporting and Retaining Graduate Students}}
+
+Inclusive recruiting must be supplemented with continuing support as students progress through graduate school.
+I lead EECS Peers, a program to provide peer mentorship for graduate students.
+I've held many ``office hours'' lending a supportive ear to dozens of graduate students, and I'm proud of mentoring 11 new EECS Peers to do the same, amplifying our capacity for impact by an order of magnitude compared to just me alone.
+I've served as a Grad Student Mentor for Berkeley's
+Women in Computer Science and Electrical Engineering Grad Mentorship Program, whose goal is to play a similar role by pairing up their first-year members with senior PhD students who can serve as mentors for them.
+In PL, I've also been a Mentor for the international mentorship program SIGPLAN-M since 2022, where I've met regularly with mentees from around the world---seeing them transition from pre-PhD, to applying to grad school, to nearly finishing their PhD---to support them as their needs change.
+
+\paragraph{\chev{white}\chev{white}\chev{white}\chev{black}\, \hls{Growing the Research Community}}
+
+% PL+HCI is a burgeoning research field, and I am privileged to be in a position to help steward and grow it.
+I take a long-term view on success for the PL+HCI community. In addition to the work I've done to mentor existing researchers, I aim to sow the seeds for the next 5, 10, and even 50 years.
+Since 2023, I have served on the Organizing Committee for PLATEAU, the biggest PL+HCI venue.
+To advance my long-term goals for the PL+HCI community,
+I specifically chose to facilitate the mentoring process of the workshop, which goes beyond a standard peer review relationship.
+% A big part of my organizing service is facilitating the mentoring process of the workshop, which goes beyond a standard peer review relationship.
+As part of this role, I personally read each paper and match the authors with relevant senior PL+HCI researchers, setting them up to have back-and-forth mentoring discussions.
+I build these pairings with both short-term goals (to offer relevant feedback to the mentees) and long-term goals (to strengthen community ties and build awareness of related work across the subfield) in mind.
+My matching process requires intensive 1-on-1 communication with dozens of researchers spanning PL and HCI; while mass emails would certainly be easier, my goal is to build a community that will be strong for decades to come, not just get a set of reviews done.
+% Beyond PLATEAU, I've been excited to teach and introduce HCI  techniques at PL conferences, like qualitative methods at OOPSLA 2021 based on my talk.
+
+To strengthen the PL+HCI research community, I've also taken on a range of service roles in which I can bring in early-stage researchers to the PL+HCI community and mentor them once they're a part of it.
+% In my work on strengthening the PL+HCI research community, I've also taken on service roles including the Publicity Chair for PLATEAU, a Program Committee Member for other PL+HCI workshops, and running events targeted toward growing the community.
+As Publicity Chair for PLATEAU, I personally reached out to early-stage researchers to encourage them to submit.
+Since 2023, as a Program Committee Member for the PL+HCI workshops HATRA and LIVE, I emphasize thoughtful and empathetic reviews geared toward newcomers---while still explaining the high bar for quality we strive for in the PL+HCI community.
+Finally, I've helped run the PL+HCI ``Swimmer School'' (akin to a summer school) and the ``Elm in the Spring'' conference, which brought together industry practitioners with PL+HCI academics, many for the first time.
+
+% encouraging new researchers
+% publicity chair for plateau, encouraging new researchers to submit
+% careful matching process match researchers to the mentor best suited to bring them into the fold.
+% I've gotten incredible feedback at conferences, in reviews, from strangers.
+% program committee for hatra and live each year since 2023, and look forward to serving on the program committee for PL venues.
+% I've helped run the pl hci swimmer school
+% and outside academia, the ``elm in the spring'' conference which brought together industry practitioners with PL+HCI academics.
+
+I've also been Organizer for the Berkeley Programming Systems Seminar and frequently stepped up to host day-long visits from external speakers.
+In my seminar and hosting roles, I prioritized (i)~inviting speakers based on identifying intellectual throughlines with research across our department and (ii)~reaching out to relevant Berkeley researchers with tailored background information to enable productive research conversations,
+Finally, I've been a Student Member of the Berkeley EECS Faculty Hiring Committee for multiple years, where I advocated for faculty who---in addition to research excellence---demonstrated sustained commitments to teaching, mentoring, fostering a healthy research climate, and  broadening participation in computing.
+
+\paragraph{Conclusion}
+
+Across my service roles, my north stars are to:
+\begin{itemize}[leftmargin=2em]
+  \item Offer detail-oriented, hands-on help to students and mentees early in their research or computing arcs.
+  \item Grow strong, interconnected research communities, forging bonds that last longer than a single event.
+  \item Contribute across many different communities and settings with the recognition that different people need different support depending on where they are in their process and what background they come from.
+    %my interconnected service roles each serve different purposes.
+  \item Build bridges and on-ramps into computing and PL+HCI from many groups of people, \textit{e.g.}, biologists, community college students, early-stage researchers.
+\end{itemize}
+As faculty, I will continue this ``mixed method'' approach to broader impact.
+Some of my service will be continuations or next-level variants of my work so far;
+\textit{e.g.}, I will step up as a Lead Organizer for PLATEAU.
+Some of my service will require starting new programs;
+\textit{e.g.}, I will mentor an interested PhD student to start a program at my university that serves the same peer-mentoring role that EECS Peers does at Berkeley.
+Overall, my service work will strengthen the PL and HCI communities at my university, build bridges from my CS department to other disciplines like biology, and
+ultimately strengthen academic support systems for researchers at every stage of their career.
+
+% strengthen research communities locally and beyond.
+
+% - taking very seriously giving hands on help who are early in whatever their research / computing arc will be
+% - community building
+% - holistic
+% - many kinds of ppl - biologists, plhci, non cs people, variety of stages of ..., potential future ppl
+% - plans for future. i plan to continue this ``mixed method'' approach starting with ...
+% => some will be abt plhci community - toplevel org at plateau
+% => specifically want to mentor phd student to start eecs peers
+% => mention school by name
+
+%
+% undergrad -> grad
+
+% PL+HCI
+
+% CS
+% - eecs peers
+% - BUS
+% - EAAA
+% - ICP
+% - awe oh, wicse girl scouts, wicse grad mentor
+% - tte reu
+% - bringing wet lab biologists into the fold
+%     - workshops on my programming tool
+%     - teaching in academic labs how to do bioinformatics
+
+% Departmentmal
+% - faculty hiring committee
+% - visit days coordinator
+% - and visit days peer advisor 5x
+% - ps seminar organizer
+% - grad admissioon
+%     - specifically noted nontraditional backgrounds and indicators of research potential
+
+\end{document}

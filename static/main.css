@@ -907,6 +907,11 @@ footer {
 	border-width: 1px;
 }
 
+.faculty-job-market b {
+	margin-left: 5px;
+	margin-right: 5px;
+}
+
 .faculty-job-market span {
 	white-space: nowrap;
 }
